@@ -1,0 +1,4 @@
+# Python 3.11 dependencies for sequence generation and Cistromer scoring.
+tensorflow==2.15.1
+keras==2.15.0
+numpy==1.26.4

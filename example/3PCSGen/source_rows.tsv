@@ -1,0 +1,17 @@
+example_row	training_row	species	transcript_id
+1	2210	Brachypodium distachyon	KQJ90478
+2	6040	Brachypodium distachyon	PNT77590
+3	6081	Eragrostis tef	Et_s1056-1.31-1.mrna1
+4	8822	Hordeum vulgare	HORVU.MOREX.r3.3HG0288240.1
+5	9062	Hordeum vulgare	HORVU.MOREX.r3.3HG0325070.1
+6	13325	Oryza brachyantha	OB02G23480.1
+7	15663	Oryza nivara	ONIVA02G16230.1
+8	19319	Oryza rufipogon	ORUFI12G05580.1
+9	35742	Setaria italica	KQL16612
+10	37317	Setaria viridis	TKV97343
+11	41316	Triticum aestivum	TraesCS2A02G237800.1
+12	46239	Triticum aestivum	TraesCS6D02G350200.1
+13	47360	Triticum dicoccoides	TRIDC1AG059290.1
+14	47363	Triticum dicoccoides	TRIDC1BG009100.3
+15	48349	Triticum dicoccoides	TRIDC6AG030860.1
+16	57656	Zea mays	Zm00001eb078460_T001

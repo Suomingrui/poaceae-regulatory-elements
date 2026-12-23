@@ -1,0 +1,16 @@
+# Local environments, reference data, checkpoints and results.
+/.venv/
+/data/*
+/models/
+/runs/
+__pycache__/
+*.py[cod]
+*.h5
+*.keras
+*.pb
+*.zip
+*.rar
+.Rhistory
+.RData
+Rplots.pdf
+!/data/maize-peaks.zip
